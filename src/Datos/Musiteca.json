@@ -1,0 +1,50 @@
+[
+  {
+    "nombre": "Fuerza Regida",
+    "genero": "Regional Mexicano",
+    "pais": "México",
+    "imagen": "fuerzaregida.jpg",
+    "albumes": [
+      {
+        "titulo": "Pa las Baby’s y Belikeada",
+        "anio": 2023,
+        "canciones": [
+          { "titulo": "TQM", "duracion": "3:30", "archivo": "tqm.mp3" },
+          { "titulo": "Sabor Fresa", "duracion": "3:12", "archivo": "saborfresa.mp3" }
+        ]
+      }
+    ]
+  },
+  {
+    "nombre": "Zion y Lennox",
+    "genero": "Reggaetón",
+    "pais": "Puerto Rico",
+    "imagen": "zionylennox.jpg",
+    "albumes": [
+      {
+        "titulo": "Motivan2",
+        "anio": 2016,
+        "canciones": [
+          { "titulo": "Otra Vez", "duracion": "3:45", "archivo": "otavez.mp3" },
+          { "titulo": "Embriágame", "duracion": "4:10", "archivo": "embriagame.mp3" }
+        ]
+      }
+    ]
+  },
+  {
+    "nombre": "Peso Pluma",
+    "genero": "Corridos Tumbados",
+    "pais": "México",
+    "imagen": "pesopluma.jpg",
+    "albumes": [
+      {
+        "titulo": "Génesis",
+        "anio": 2023,
+        "canciones": [
+          { "titulo": "Ella Baila Sola", "duracion": "3:30", "archivo": "ellabailasola.mp3" },
+          { "titulo": "PRC", "duracion": "3:10", "archivo": "prc.mp3" }
+        ]
+      }
+    ]
+  }
+]
